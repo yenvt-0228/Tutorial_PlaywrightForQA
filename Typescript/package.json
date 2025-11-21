@@ -1,0 +1,23 @@
+{
+  "name": "typescript-learning-project",
+  "version": "1.0.0",
+  "description": "A TypeScript learning project with examples and exercises",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node dist/index.js",
+    "functions": "npm run build && node dist/run-functions.js",
+    "classes": "npm run build && node dist/classes.js",
+    "this": "npm run build && node dist/thisPractice.js",
+    "test:login": "npm run build && node dist/pages/testLogin.js",
+    "clean": "rm -rf dist"
+  },
+  "keywords": ["typescript", "learning", "tutorial"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.3.0",
+    "@types/node": "^20.0.0"
+  }
+}
