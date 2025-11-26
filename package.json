@@ -1,0 +1,30 @@
+{
+  "name": "tutorial_playwrightforqa",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "test:bai3": "playwright test tests/bai3-kiem-tra-gio-hang.spec.js",
+    "test:bai4": "playwright test tests/bai4-login-logout.spec.js",
+    "test:globalsqa": "playwright test tests/globalsqa-register.spec.js",
+    "test:todomvc": "playwright test tests/todomvc-locator-methods.spec.js",
+    "report": "playwright show-report"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/awesome-academy/Tutorial_PlaywrightForQA.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/awesome-academy/Tutorial_PlaywrightForQA/issues"
+  },
+  "homepage": "https://github.com/awesome-academy/Tutorial_PlaywrightForQA#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.57.0"
+  }
+}
