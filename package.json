@@ -1,0 +1,29 @@
+{
+  "name": "tutorial_playwrightforqa",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "test:todo": "playwright test tests/todo.spec.ts",
+    "report": "playwright show-report"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/awesome-academy/Tutorial_PlaywrightForQA.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/awesome-academy/Tutorial_PlaywrightForQA/issues"
+  },
+  "homepage": "https://github.com/awesome-academy/Tutorial_PlaywrightForQA#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.57.0",
+    "@types/node": "^24.10.1",
+    "typescript": "^5.9.3"
+  }
+}
