@@ -1,0 +1,23 @@
+project_type: "multi-site"
+project_name: "enterprise-testing-suite"
+sites:
+  - name: "main-app"
+    base_url: "https://app.example.com"
+    login_url: "https://app.example.com/login"
+    auth_fields:
+      - name: "email"
+        env_var: "MAIN_APP_EMAIL"
+        example: "user@example.com"
+      - name: "password"
+        env_var: "MAIN_APP_PASSWORD"
+        example: "password123"
+  - name: "admin-portal"
+    base_url: "https://admin.example.com"
+    login_url: "https://admin.example.com/signin"
+    auth_fields:
+      - name: "username"
+        env_var: "ADMIN_USERNAME"
+        example: "admin"
+      - name: "password"
+        env_var: "ADMIN_PASSWORD"
+        example: "adminpass"
